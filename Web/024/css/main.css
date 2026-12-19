@@ -198,7 +198,7 @@ section.hero .inner-hero {
 }
 .header .left-part {
     float: left;
-    margin-left: 50px;
+    margin-left: 64px;
 }
 .header .logo {
     margin-top: 10px;
@@ -838,7 +838,7 @@ blockquote {
         display: block;
     }
     .header .left-part {
-        margin-left: 30px;
+        margin-left: 64px;
     }
     .header {
         background-color: rgba(255, 255, 255, 0.98) !important;
@@ -913,7 +913,7 @@ blockquote {
         display: block;
     }
     .header .left-part {
-        margin-left: 30px;
+        margin-left: 64px;
     }
     .header {
         background-color: rgba(255, 255, 255, 0.98) !important;
@@ -1006,7 +1006,7 @@ blockquote {
         display: block;
     }
     .header .left-part {
-        margin-left: 30px;
+        margin-left: 64px;
     }
     .header {
         background-color: rgba(255, 255, 255, 0.98) !important;
